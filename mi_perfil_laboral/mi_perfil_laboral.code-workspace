@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../recipe-page-main"
+		},
+		{
+			"path": "../convertidor"
+		}
+	],
+	"settings": {}
+}

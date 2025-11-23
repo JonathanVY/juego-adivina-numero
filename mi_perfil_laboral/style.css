@@ -1,0 +1,52 @@
+/* Estilos generales */
+body {
+    font-family: sans-serif;
+    color: #383838;
+    padding-top: 60px; /* Espacio para evitar que la barra de navegación fija oculte el contenido */
+}
+
+h1, h2, h3 {
+    color: #2f00ff; /* Color primario de Bootstrap */
+}
+
+/* Estilos para la sección de inicio */
+#inicio {
+    text-align: center;
+}
+
+#inicio img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Para que la imagen circular no se deforme */
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+#inicio .lead {
+    font-style: italic;
+    color: #6c757d; /* Color secundario de Bootstrap */
+}
+
+/* Estilos para las secciones de experiencia, educación y recomendaciones */
+#experiencia .card,
+#educacion .card,
+#recomendaciones .card {
+    border: 1px solid #dee2e6; /* Borde ligero para las tarjetas */
+    box-shadow: 0 0.15rem 0.5rem rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+/* Estilos para la sección de habilidades */
+#habilidades h3 {
+    margin-top: 0;
+}
+
+#habilidades ul {
+    padding-left: 20px;
+}
+
+/* Estilos para el footer */
+footer {
+    position: relative; /* Para asegurar que esté al final del contenido */
+    width: 100%;
+}
